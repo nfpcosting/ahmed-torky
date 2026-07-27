@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Torky | ERP & Costing</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #050505;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* خلفية الأكواد المتحركة */
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        /* تصميم الكارت الفخم */
+        .card {
+            background: rgba(15, 15, 15, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 25px;
+            padding: 40px 30px;
+            width: 85%;
+            max-width: 380px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6), 0 0 20px rgba(212, 175, 55, 0.15);
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(135deg, #d4af37, #aa8c2c);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: #0d0d0d;
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .name {
+            font-size: 28px;
+            margin: 0;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        .title {
+            font-size: 15px;
+            color: #d4af37;
+            margin-top: 8px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .company {
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        .location {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-wa:hover { background-color: #25D366; border-color: #25D366; color: #fff; }
+        .btn-call:hover { background-color: #d4af37; border-color: #d4af37; color: #000; }
+        .btn-tg:hover { background-color: #0088cc; border-color: #0088cc; }
+        .btn-mail:hover { background-color: #ea4335; border-color: #ea4335; }
+        .btn-fb:hover { background-color: #1877f2; border-color: #1877f2; }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 11px;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Canvas لتشغيل الحركة في الخلفية -->
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="card">
+        <div class="avatar">AT</div>
+        <h1 class="name">Ahmed Torky</h1>
+        <div class="title">Cost Accountant | ERP Designer</div>
+        <div class="company">New Future Plast</div>
+        <span class="location">📍 Sadat City, Menoufia</span>
+
+        <a href="tel:+201063452649" class="btn btn-call">📞 Call: 01063452649</a>
+        <a href="https://wa.me/201063452649" class="btn btn-wa">💬 WhatsApp</a>
+        <a href="https://t.me/TRINDUSTRY" class="btn btn-tg">✈️ Telegram</a>
+        <a href="mailto:lrtorky@gmail.com" class="btn btn-mail">✉️ Email</a>
+        <a href="https://www.facebook.com/share/1BS1HxFCyL/" class="btn btn-fb">📘 Facebook</a>
+
+        <div class="footer">Digital Business Card</div>
+    </div>
+
+    <script>
+        // كود الجافاسكريبت لتشغيل خلفية الأكواد المتحركة
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const chars = "01010101 $ € £ { } [ ] < > / * + - = % ERP COST ACCOUNT 0123456789";
+        const charsArray = chars.split(" ");
+        const fontSize = 16;
+        let columns = Math.floor(canvas.width / fontSize);
+        let drops = Array(columns).fill(1);
+
+        function draw() {
+            ctx.fillStyle = 'rgba(5, 5, 5, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#d4af37'; // لون ذهبي فخم
+            ctx.font = fontSize + 'px monospace';
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = charsArray[Math.floor(Math.random() * charsArray.length)];
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(draw, 50);
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            columns = Math.floor(canvas.width / fontSize);
+            drops = Array(columns).fill(1);
+        });
+    </script>
+
+</body>
+</html>
