@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nfpcosting.github.io/ahmed-torky/sitemap.xml
