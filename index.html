@@ -53,8 +53,8 @@ a{color:inherit}
 #rain{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:.22;-webkit-mask-image:linear-gradient(#000 40%,transparent 95%);mask-image:linear-gradient(#000 40%,transparent 95%)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 55% at 50% 0%,rgba(212,175,55,.2),transparent 70%),radial-gradient(50% 40% at 85% 70%,rgba(212,175,55,.08),transparent 70%)}
 .pill{display:inline-block;border:1px solid var(--line);background:rgba(212,175,55,.07);color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:1.5px;padding:7px 18px;border-radius:999px;margin-bottom:24px}
-h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.2;font-weight:800}
-.latin{display:block;direction:ltr;color:#6f6a5c;letter-spacing:9px;text-transform:uppercase;font-size:clamp(.75rem,2vw,.95rem);margin-top:6px}
+h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.32;font-weight:800}
+.latin{display:block;direction:ltr;color:#6f6a5c;letter-spacing:9px;text-transform:uppercase;font-size:clamp(.75rem,2vw,.95rem);margin-top:12px}
 .typer{direction:ltr;margin:22px auto 0;height:2em;font:600 clamp(1rem,2.6vw,1.3rem)/2em Consolas,'Courier New',monospace;color:var(--gold);white-space:nowrap;overflow:hidden}
 .typer i{font-style:normal;color:#fff;animation:bl .9s step-end infinite}
 @keyframes bl{50%{opacity:0}}
@@ -116,7 +116,7 @@ h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.2;font-weight:800}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
 .step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px 26px;counter-increment:s}
-.step::before{content:"0" counter(s);position:absolute;top:14px;left:20px;font-size:3rem;font-weight:800;color:rgba(212,175,55,.14);line-height:1}
+.step::before{content:"0" counter(s);display:block;font-size:2.2rem;font-weight:800;color:rgba(212,175,55,.22);line-height:1;margin-bottom:10px}
 .step h3{font-size:1.15rem;margin-bottom:8px;color:var(--gold-hi)}
 .step p{color:#c3beb0;font-size:15px}
 @media(max-width:860px){.steps{grid-template-columns:1fr}}
@@ -163,7 +163,7 @@ h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.2;font-weight:800}
 .lang:hover{border-color:var(--gold)}
 @media(max-width:480px){.brand small{display:none}.brand b{white-space:nowrap}.nav-in{gap:6px}.links{gap:6px}.badge{width:32px;height:32px;font-size:12px}.brand{gap:7px}.brand b{font-size:14px}.lang{padding:8px 10px;font-size:12px}.cta{padding:8px 11px;font-size:12px!important}}
 html[dir=ltr] .latin{display:none}
-html[dir=ltr] .step::before{left:auto;right:20px}
+
 html[dir=ltr] .body h3 small{text-align:left}
 html[dir=ltr] .fab{left:auto;right:18px}
 html[dir=ltr] body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif}
@@ -209,7 +209,7 @@ html[dir=ltr] .lead,html[dir=ltr] .step p,html[dir=ltr] .tcard blockquote{line-h
 </div></div>
 
 <section class="sec" id="work"><div class="container">
-  <div class="head rv"><span class="kicker">Portfolio</span><h2><span data-en="My work that is live on the web right now">اهم المشروعات </span></h2><p><span data-en="5 complete platforms, from the first idea until they run on their own. Click any site and see for yourself.">5 منصات كاملة، من أول الفكرة لحد ما بتشتغل لوحدها. اضغط على أي موقع وشوف بنفسك.</span></p><hr class="rule"></div>
+  <div class="head rv"><span class="kicker">Portfolio</span><h2><span data-en="My work that is live on the web right now">أعمالي اللي شغّالة على النت دلوقتي</span></h2><p><span data-en="5 complete platforms, from the first idea until they run on their own. Click any site and see for yourself.">5 منصات كاملة، من أول الفكرة لحد ما بتشتغل لوحدها. اضغط على أي موقع وشوف بنفسك.</span></p><hr class="rule"></div>
   <div class="grid">
 
     <article class="proj big rv">
@@ -263,7 +263,7 @@ html[dir=ltr] .lead,html[dir=ltr] .step p,html[dir=ltr] .tcard blockquote{line-h
       <div class="body">
         <span class="chip"><span data-en="Mobile phones and accessories store">متجر موبايلات وإكسسوارات</span></span>
         <h3>SEE STORE<small>seestore.torkyerb.xyz</small></h3>
-        <p><span data-en="A store for original phones and accessories: search and category filters, rotating offers in a bar at the top of the page, cash on delivery, certified warranty, returns within 14 days, and a ready QR code that opens the store on the customer&#x27;s phone."><span data-en="Mobile phones and accessories store">متجر موبايلات وإكسسوارات</span> أصلية: بحث وفلاتر للأصناف، عروض متجددة في شريط أعلى الصفحة، دفع عند الاستلام، ضمان معتمد، مرتجعات خلال 14 يوم، وQR جاهز يفتح المتجر من موبايل العميل.</span></p>
+        <p><span data-en="A store for original phones and accessories: search and category filters, rotating offers in a bar at the top of the page, cash on delivery, certified warranty, returns within 14 days, and a ready QR code that opens the store on the customer&#x27;s phone.">متجر موبايلات وإكسسوارات أصلية: بحث وفلاتر للأصناف، عروض متجددة في شريط أعلى الصفحة، دفع عند الاستلام، ضمان معتمد، مرتجعات خلال 14 يوم، وQR جاهز يفتح المتجر من موبايل العميل.</span></p>
         <div class="tags"><span>E-commerce</span><span>POS</span><span>QR</span></div>
         <div class="res"><span data-en="&lt;b&gt;Result&lt;/b&gt; Stock-taking that used to take days is now one button press, with shifts and inventory visible from anywhere."><b>النتيجة</b> الجرد اللي كان بياخد أيام بقى بضغطة زرار، والشيفتات والمخزون قدامه من أي مكان.</span></div>
         <a class="visit" href="https://seestore.torkyerb.xyz/" target="_blank" rel="noopener"><span data-en="Visit site ↗">زيارة الموقع ↗</span></a>
@@ -276,7 +276,7 @@ html[dir=ltr] .lead,html[dir=ltr] .step p,html[dir=ltr] .tcard blockquote{line-h
 <section class="sec" id="process" style="background:#090909"><div class="container">
   <div class="head rv"><span class="kicker">Process</span><h2><span data-en="How do we work together?"><span data-en="How we work">إزاي بنشتغل</span> مع بعض؟</span></h2><p><span data-en="3 clear steps from the first call to delivery.">3 خطوات واضحة من أول مكالمة لحد التسليم.</span></p><hr class="rule"></div>
   <div class="steps">
-    <div class="step rv"><h3><span data-en="A call to understand your work">مكالمة وفهم الشغل</span></h3><p><span data-en="We listen to how you work today: paper, Excel, warehouse, accounts, and what hurts.">بنسمع منك الدورة الحالية: ورق، إكسيل، مخزن، حسابات، وإيه اللي يسهل الشغل </span></p></div>
+    <div class="step rv"><h3><span data-en="A call to understand your work">مكالمة وفهم الشغل</span></h3><p><span data-en="We listen to how you work today: paper, Excel, warehouse, accounts, and what hurts.">بنسمع منك الدورة الحالية: ورق، إكسيل، مخزن، حسابات، وإيه اللي بيعطّلك.</span></p></div>
     <div class="step rv"><h3><span data-en="Analysis and design">تحليل وتصميم</span></h3><p><span data-en="We map the document cycle and reports you need and agree on the scope before we start.">بنرسم دورة المستندات والتقارير اللي تحتاجها وبنتفق على المطلوب قبل ما نبدأ.</span></p></div>
     <div class="step rv"><h3><span data-en="Delivery and launch">تسليم وتشغيل</span></h3><p><span data-en="The system is delivered live on your own domain, with a walkthrough for your team.">النظام بيتسلم شغّال على الدومين بتاعك، مع شرح استخدام لفريقك.</span></p></div>
   </div>
@@ -305,7 +305,7 @@ html[dir=ltr] .lead,html[dir=ltr] .step p,html[dir=ltr] .tcard blockquote{line-h
 </div></section>
 
 <section class="sec" id="contact"><div class="container">
-  <div class="head rv"><span class="kicker">Contact</span><h2><span data-en="Have an idea? Let&#x27;s work on it">عندك فكرة؟ </span></h2><p><span data-en="Send me a message on any of these channels and I will reply as soon as I can.">ابعتلي رسالة على أي قناة من دول وهرد عليك في أسرع وقت.</span></p><hr class="rule"></div>
+  <div class="head rv"><span class="kicker">Contact</span><h2><span data-en="Have an idea? Let&#x27;s work on it">عندك فكرة؟ يلا نشتغل عليها</span></h2><p><span data-en="Send me a message on any of these channels and I will reply as soon as I can.">ابعتلي رسالة على أي قناة من دول وهرد عليك في أسرع وقت.</span></p><hr class="rule"></div>
   <div class="contact rv">
     <div class="avatar">AT</div>
     <div class="n">Ahmed Torky</div><div class="t">Cost Accountant | ERP Designer</div>
