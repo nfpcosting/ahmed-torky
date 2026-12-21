@@ -3,9 +3,35 @@
   "updated": "2026-12-21",
   "posts": [
     {
+      "id": "2026-12-21-product-cost-vs-material-price",
+      "date": "2026-12-21",
+      "tags": [
+        "تكاليف صناعية",
+        "costing"
+      ],
+      "title": {
+        "ar": "تكلفة الصنف مش سعر الخامة",
+        "en": "Product cost is not the price of the material"
+      },
+      "body": {
+        "ar": "قطعة بلاستيك ١٠٠ جرام بخامة ٤٥ جنيه للكيلو تبان ٤.٥٠ جنيه، وبهامش ٣٠٪ تبان مكسب ١.٣٥. لو حسبت الهالك ووقت الماكينة والأجور والمصاريف غير المباشرة، التكلفة الحقيقية تطلع ٥.٨٢ والمكسب يبقى ٣ قروش.\n\nالمقال كامل بالأرقام والجدول على صفحته.",
+        "en": "A 100 g plastic part at 45 EGP/kg looks like 4.50 EGP, so a 30% markup looks like 1.35 of profit. Count waste, machine time, direct labour and overheads and the real cost is 5.82, leaving three piastres.\n\nThe full piece, with the figures and the table, is on its own page."
+      },
+      "link": {
+        "href": "updates/product-cost-vs-material-price.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
+    {
       "id": "2026-12-21-site-relaunch",
       "date": "2026-12-21",
-      "tags": ["الموقع", "site"],
+      "tags": [
+        "الموقع",
+        "site"
+      ],
       "title": {
         "ar": "الموقع بقى صفحات، مش صفحة واحدة",
         "en": "The site is now pages, not one long page"
@@ -18,7 +44,10 @@
     {
       "id": "2026-12-21-free-templates",
       "date": "2026-12-21",
-      "tags": ["قوالب", "templates"],
+      "tags": [
+        "قوالب",
+        "templates"
+      ],
       "title": {
         "ar": "ثلاث قوالب إكسل مجانية للتحميل",
         "en": "Three free Excel templates to download"
@@ -29,7 +58,10 @@
       },
       "link": {
         "href": "services/templates-free.html",
-        "label": { "ar": "افتح صفحة القوالب", "en": "Open the templates page" }
+        "label": {
+          "ar": "افتح صفحة القوالب",
+          "en": "Open the templates page"
+        }
       }
     }
   ]
