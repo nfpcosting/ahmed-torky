@@ -244,6 +244,8 @@ section[id]{scroll-margin-top:84px}
   background:rgba(255,255,255,.015);
 }
 .pay small{color:var(--muted);font-size:12.5px}
+.pay .ph.ltr{direction:ltr;unicode-bidi:embed;font-size:13.5px;letter-spacing:.02em;color:var(--ink)}
+.pay-btn{align-self:flex-start;margin-top:2px}
 .pay-note{
   margin-top:18px;display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:13.5px;
   border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px;background:rgba(255,255,255,.02);
