@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -43,6 +44,18 @@
     </div>
   </div>
 </header>
+<nav class="qstrip" aria-label="اختصارات" data-ar-aria-label="اختصارات" data-en-aria-label="Shortcuts">
+  <div class="qstrip-in">
+    <a class="qchip" href="work.html" data-chip="work" data-ar="الشغل" data-en="Work">الشغل</a>
+    <a class="qchip is-on" href="services.html" data-chip="services" aria-current="page" data-ar="الخدمات" data-en="Services">الخدمات</a>
+    <a class="qchip" href="services/templates-free.html" data-chip="templates" data-ar="القوالب" data-en="Templates">القوالب</a>
+    <a class="qchip" href="services.html#courses" data-chip="courses" data-ar="الدورات" data-en="Courses">الدورات</a>
+    <a class="qchip" href="updates.html" data-chip="updates" data-ar="التحديثات" data-en="Updates">التحديثات</a>
+    <a class="qchip" href="payments.html" data-chip="payments" data-ar="الدفع" data-en="Payments">الدفع</a>
+    <a class="qchip" href="faq.html" data-chip="faq" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
+    <a class="qchip" href="contact.html" data-chip="contact" data-ar="اتكلم معايا" data-en="Talk to me">اتكلم معايا</a>
+  </div>
+</nav>
 
 <main id="top">
   <section class="page-hero">
@@ -80,7 +93,7 @@
           <p data-ar="تقفيل الشهر ومطابقات البنك والمخزون وميزان مراجعة يتطابق." data-en="Month-end close, bank and stock reconciliations, a trial balance that ties.">تقفيل الشهر ومطابقات البنك والمخزون وميزان مراجعة يتطابق.</p>
           <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
         </a>
-        <a class="svc-card reveal" href="services/cost-accounting-course.html">
+        <a class="svc-card reveal" id="courses" href="services/cost-accounting-course.html">
           <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></div>
           <h3 data-ar="دورات محاسبة التكاليف" data-en="Cost accounting courses">دورات محاسبة التكاليف</h3>
           <p data-ar="دورة عملية على تكلفة الصنف من الخامة لحد قائمة التكاليف." data-en="A practical course on item costing, from raw material to the cost statement.">دورة عملية على تكلفة الصنف من الخامة لحد قائمة التكاليف.</p>

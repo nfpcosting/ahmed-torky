@@ -153,9 +153,67 @@
     video.addEventListener('ended', function () { hint.classList.remove('hidden'); });
   }
 
+
+  function startShortcuts() {
+    var strip = document.querySelector('.qstrip');
+    if (!strip) return;
+    var inner = strip.querySelector('.qstrip-in') || strip;
+    var chips = Array.prototype.slice.call(strip.querySelectorAll('.qchip'));
+    if (!chips.length) return;
+
+    var base = null;
+    chips.forEach(function (c) { if (c.hasAttribute('aria-current')) base = c; });
+
+    function light(el) {
+      chips.forEach(function (c) { c.classList.toggle('is-on', c === el); });
+    }
+    function chipFor(key) {
+      for (var i = 0; i < chips.length; i++) {
+        if (chips[i].getAttribute('data-chip') === key) return chips[i];
+      }
+      return null;
+    }
+
+    // scroll spy: sections on this page marked with data-chip take over the highlight
+    var marks = Array.prototype.slice.call(document.querySelectorAll('[data-chip]')).filter(function (m) {
+      return !m.classList.contains('qchip');
+    });
+    var ticking = false;
+    function spy() {
+      ticking = false;
+      var line = strip.getBoundingClientRect().bottom + 48;
+      var hit = null;
+      marks.forEach(function (m) {
+        var r = m.getBoundingClientRect();
+        if (r.top <= line && r.bottom > line) hit = m;
+      });
+      var target = hit ? chipFor(hit.getAttribute('data-chip')) : base;
+      if (target) light(target);
+    }
+    if (marks.length) {
+      window.addEventListener('scroll', function () {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(spy);
+      }, { passive: true });
+      spy();
+    }
+
+    // on a narrow screen, bring the lit chip into view inside the strip only
+    var active = strip.querySelector('.qchip.is-on');
+    if (active && inner.scrollWidth > inner.clientWidth + 4) {
+      var r = active.getBoundingClientRect(), sr = inner.getBoundingClientRect();
+      if (r.left < sr.left || r.right > sr.right) {
+        try { active.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) {}
+        window.scrollTo(window.pageXOffset, window.pageYOffset);
+      }
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     startLang();
     startNav();
+    startShortcuts();
     startReveal();
     startCards();
     startCardLinks();
