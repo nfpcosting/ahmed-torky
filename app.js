@@ -99,6 +99,18 @@
     vids.forEach(function (v) { io.observe(v); });
   }
 
+  function startCardLinks() {
+    document.querySelectorAll('.card').forEach(function (card) {
+      var media = card.querySelector('.card-media');
+      var link = card.querySelector('.card-link');
+      if (!media || !link) return;
+      media.style.cursor = 'pointer';
+      media.addEventListener('click', function () {
+        window.open(link.getAttribute('href'), '_blank', 'noopener');
+      });
+    });
+  }
+
   function startFilm() {
     var film = document.querySelector('.film');
     if (!film) return;
@@ -126,6 +138,7 @@
     startNav();
     startReveal();
     startCards();
+    startCardLinks();
     startFilm();
   });
 })();
