@@ -151,7 +151,7 @@ html[dir=rtl] .hero h1{max-width:18ch;line-height:1.3}
 /* ---------- work ---------- */
 .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
 .card.lead{grid-column:1/-1}
-.card.lead .card-media video{aspect-ratio:16/9}
+.card.lead .card-media video{aspect-ratio:21/9;object-position:top center}
 .card.lead .card-body h3{font-size:22px}
 section[id]{scroll-margin-top:84px}
 .card{
@@ -337,12 +337,6 @@ html[dir=rtl] .foot-grid h4{letter-spacing:.02em;font-size:13px}
 .reveal.in{opacity:1;transform:none}
 
 /* ---------- responsive ---------- */
-@media (min-width:1081px){
-  .card.lead{display:grid;grid-template-columns:1.5fr .5fr;align-items:stretch}
-  .card.lead .card-media{border-bottom:0;border-inline-end:1px solid var(--line)}
-  .card.lead .card-media video{height:100%;aspect-ratio:auto;object-fit:cover;object-position:top center}
-  .card.lead .card-body{padding:clamp(22px,2.4vw,34px)}
-}
 @media (max-width:980px){
   .nav-links{display:none}
   .nav-links.open{
