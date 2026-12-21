@@ -84,7 +84,7 @@ html[dir=ltr] .eyebrow{letter-spacing:.12em}
   font-family:inherit;white-space:nowrap;
 }
 .btn:hover{transform:translateY(-1px)}
-.btn-gold{background:var(--grad);color:#04121c;box-shadow:0 10px 30px -14px rgba(0,114,255,.7)}
+.btn-gold{background:var(--grad);color:#04121c;box-shadow:0 10px 24px -18px rgba(0,114,255,.9)}
 .btn-gold:hover{filter:brightness(1.08)}
 .btn-ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.02)}
 .btn-ghost:hover{border-color:var(--gold-line);color:var(--gold)}
