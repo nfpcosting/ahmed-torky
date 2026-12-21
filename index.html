@@ -64,7 +64,7 @@
       </div>
 
       <div class="film">
-        <video id="film" poster="assets/film-poster.jpg" preload="metadata" playsinline muted autoplay loop src="assets/film.mp4"></video>
+        <video id="film" poster="assets/intro-poster.jpg" preload="auto" playsinline muted autoplay loop src="assets/intro.mp4"></video>
         <button class="film-sound" type="button" aria-pressed="false" aria-label="Sound">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>
           <span data-ar="الصوت مقفول" data-en="Sound off">الصوت مقفول</span>
@@ -75,12 +75,12 @@
           </button>
         </div>
         <div class="film-bar">
-          <span class="tag" data-ar="الفيديو" data-en="FILM">الفيديو</span>
-          <strong data-ar="من جوه Torky ERP" data-en="Inside Torky ERP">من جوه Torky ERP</strong>
-          <span data-ar="٩٤ ثانية: التكويد، فواتير الشراء والبيع، التحصيل، الخزينة، ميزان المراجعة، وقائمة الدخل." data-en="94 seconds: item coding, purchase and sales invoices, collection, treasury, trial balance and income statement.">٩٤ ثانية: التكويد، فواتير الشراء والبيع، التحصيل، الخزينة، ميزان المراجعة، وقائمة الدخل.</span>
+          <span class="tag" data-ar="المقدمة" data-en="INTRO">المقدمة</span>
+          <strong data-ar="أحمد تركي — ٣٨ ثانية" data-en="Ahmed El-Torky — 38 seconds">أحمد تركي — ٣٨ ثانية</strong>
+          <span data-ar="مين أنا، وإيه اللي ببنيه، والأنظمة الخمسة اللي شغالة على النت." data-en="Who I am, what I build, and the five systems running live.">مين أنا، وإيه اللي ببنيه، والأنظمة الخمسة اللي شغالة على النت.</span>
           <span class="spacer"></span>
-          <a class="card-link" href="https://melt.torkyerb.xyz/" target="_blank" rel="noopener">
-            <span data-ar="افتح النظام" data-en="Open the system">افتح النظام</span>
+          <a class="card-link" href="#full-film">
+            <span data-ar="شوف النظام كامل" data-en="See the whole system">شوف النظام كامل</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
         </div>
@@ -100,7 +100,20 @@
       <div class="section-head reveal">
         <span class="eyebrow" data-ar="الشغل" data-en="Work">الشغل</span>
         <h2 data-ar="خمسة أنظمة شغالة دلوقتي" data-en="Five systems running right now">خمسة أنظمة شغالة دلوقتي</h2>
-        <p data-ar="كل كارت تحته فيديو مسجّل من جوه النظام نفسه، واللينك بيفتح على النظام الحقيقي. مفيش صورة مركّبة ولا رقم متخيّل." data-en="Every card carries a clip recorded from inside the system itself, and its link opens the real thing. No composed screenshots, no invented numbers.">كل كارت تحته فيديو مسجّل من جوه النظام نفسه، واللينك بيفتح على النظام الحقيقي. مفيش صورة مركّبة ولا رقم متخيّل.</p>
+        <p data-ar="فوق: الفيديو الكامل من جوه Torky ERP. وتحت: كل كارت تحته فيديو مسجّل من جوه النظام نفسه، واللينك بيفتح على النظام الحقيقي." data-en="Above: the full walkthrough from inside Torky ERP. Below: every card carries a clip recorded from inside the system itself, and its link opens the real thing.">كل كارت تحته فيديو مسجّل من جوه النظام نفسه، واللينك بيفتح على النظام الحقيقي. مفيش صورة مركّبة ولا رقم متخيّل.</p>
+      </div>
+
+      <div class="fullfilm reveal" id="full-film">
+        <div class="fullfilm-head">
+          <span class="eyebrow" data-ar="النظام كامل" data-en="THE FULL SYSTEM">النظام كامل</span>
+          <h3 data-ar="شوف النظام كامل — ٩٤ ثانية" data-en="See the whole system — 94 seconds">شوف النظام كامل — ٩٤ ثانية</h3>
+          <p data-ar="جولة من جوه Torky ERP: التكويد، فواتير الشراء والبيع، التحصيل، الخزينة، ميزان المراجعة، وقائمة الدخل. دوس تشغيل." data-en="A walkthrough from inside Torky ERP: item coding, purchase and sales invoices, collection, treasury, trial balance and the income statement. Press play.">جولة من جوه Torky ERP: التكويد، فواتير الشراء والبيع، التحصيل، الخزينة، ميزان المراجعة، وقائمة الدخل. دوس تشغيل.</p>
+          <a class="card-link" href="https://melt.torkyerb.xyz/" target="_blank" rel="noopener">
+            <span data-ar="افتح النظام" data-en="Open the system">افتح النظام</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+        <video poster="assets/film-poster.jpg" preload="none" playsinline controls src="assets/film.mp4"></video>
       </div>
 
       <div class="work-grid">

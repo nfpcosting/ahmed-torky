@@ -475,3 +475,15 @@ html[dir=rtl] .foot-grid h4{letter-spacing:.02em;font-size:13px}
 /* tighter spacing under page heroes */
 .page-hero{padding-bottom:clamp(14px,2vw,22px)}
 .page-hero + .section{padding-top:clamp(24px,3.4vw,42px)}
+
+/* full system film, at the top of the work section */
+.fullfilm{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--card);
+  padding:clamp(16px,2.4vw,24px);margin-bottom:clamp(22px,3vw,34px);
+  display:grid;gap:clamp(14px,2vw,20px);
+}
+.fullfilm-head{display:grid;gap:8px;justify-items:start}
+.fullfilm-head h3{font-size:clamp(19px,2.5vw,25px)}
+.fullfilm-head p{color:var(--muted);font-size:14.5px;max-width:70ch}
+.fullfilm-head .card-link{margin-top:4px}
+.fullfilm video{width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block}
