@@ -17,8 +17,8 @@
 
   var PHONE = window.matchMedia('(max-width: 640px)');
   var CUTS = {
-    wide: { src: 'assets/intro-16x9-v3.mp4', poster: 'assets/intro-16x9-v3-poster.jpg' },
-    tall: { src: 'assets/intro-9x16-v3.mp4', poster: 'assets/intro-9x16-v3-poster.jpg' }
+    wide: { src: 'assets/intro-16x9.mp4', poster: 'assets/intro-16x9-poster.jpg' },
+    tall: { src: 'assets/intro-9x16.mp4', poster: 'assets/intro-9x16-poster.jpg' }
   };
 
   function pick() { return PHONE.matches ? CUTS.tall : CUTS.wide; }
