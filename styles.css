@@ -549,3 +549,8 @@ body.intro-lock{overflow:hidden}
 
 @media (max-width:900px){.link-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.link-grid{grid-template-columns:1fr}}
+
+/* the phone cut of the intro is portrait */
+.intro-box.portrait{width:min(430px,94vw)}
+.intro-box.portrait video{aspect-ratio:9/16;max-height:76vh;object-fit:contain}
+.intro-box video{max-height:76vh}
