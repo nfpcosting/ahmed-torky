@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "posts": [
+    {
+      "id": "2026-12-21-site-relaunch",
+      "date": "2026-12-21",
+      "tags": ["الموقع", "site"],
+      "title": {
+        "ar": "الموقع بقى صفحات، مش صفحة واحدة",
+        "en": "The site is now pages, not one long page"
+      },
+      "body": {
+        "ar": "كل خدمة بقى ليها صفحة لوحدها: مواقع، تطبيقات ويب، تطبيقات موبايل، مراجعة وإمساك دفاتر، دورات محاسبة تكاليف، دورات إكسل ودوريات، كتابة CV، وقوالب مجانية واحترافية.\n\nالصفحة دي هي سجل التحديثات. كل يوم بينزل هنا اللي اتعمل: نظام اتظبط، قالب نزل، دورة فتحت، أو شغل جديد على لينك.",
+        "en": "Every service now has its own page: websites, web applications, mobile apps, accounting review and bookkeeping, cost accounting courses, Excel courses and sessions, CV writing, and free and professional templates.\n\nThis page is the log. What got done goes here each day: a system fixed, a template released, a course opening, or new work on a link."
+      }
+    },
+    {
+      "id": "2026-12-21-free-templates",
+      "date": "2026-12-21",
+      "tags": ["قوالب", "templates"],
+      "title": {
+        "ar": "ثلاث قوالب إكسل مجانية للتحميل",
+        "en": "Three free Excel templates to download"
+      },
+      "body": {
+        "ar": "نزلت ثلاثة ملفات إكسل مجانية: متابعة التدفقات النقدية، نموذج فاتورة، وشيت تكلفة صنف. الملفات بمعادلات شغالة، بتفتح على إكسل وGoogle Sheets، وبدون تسجيل ولا إيميل.\n\nالتحميل من صفحة القوالب المجانية.",
+        "en": "Three free Excel files are up: a cash-flow tracker, an invoice template and an item cost sheet. They use live formulas, open in Excel and Google Sheets, and need no sign-up or email.\n\nDownloads are on the free templates page."
+      },
+      "link": {
+        "href": "services/templates-free.html",
+        "label": { "ar": "افتح صفحة القوالب", "en": "Open the templates page" }
+      }
+    }
+  ]
+}

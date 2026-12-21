@@ -35,6 +35,7 @@
     });
 
     try { localStorage.setItem(STORE, lang); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: lang } }));
   }
 
   function startLang() {
@@ -127,6 +128,25 @@
     }
     hint.addEventListener('click', play);
     if (btn) btn.addEventListener('click', function (e) { e.stopPropagation(); play(); });
+
+    var sound = film.querySelector('.film-sound');
+    if (video.hasAttribute('autoplay')) {
+      var p0 = video.play();
+      if (p0 && p0.catch) p0.catch(function () { hint.classList.remove('hidden'); });
+      else hint.classList.add('hidden');
+    }
+    if (sound) {
+      sound.addEventListener('click', function (e) {
+        e.stopPropagation();
+        video.muted = !video.muted;
+        if (!video.muted) { video.controls = true; var pp = video.play(); if (pp && pp.catch) pp.catch(function () {}); }
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.classList.toggle('on', !video.muted);
+        sound.querySelector('span').textContent = video.muted
+          ? (document.documentElement.lang === 'en' ? 'Sound off' : 'الصوت مقفول')
+          : (document.documentElement.lang === 'en' ? 'Sound on' : 'الصوت شغال');
+      });
+    }
     video.addEventListener('pause', function () {
       if (video.currentTime === 0 || video.ended) hint.classList.remove('hidden');
     });

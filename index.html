@@ -16,7 +16,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306070b'/%3E%3Ctext x='32' y='43' font-size='30' font-weight='bold' text-anchor='middle' fill='%23d9b45c' font-family='Arial'%3ET%3C/text%3E%3C/svg%3E">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -30,10 +29,11 @@
     </a>
     <nav class="nav-links" id="navLinks">
       <a href="#work" data-ar="الشغل" data-en="Work">الشغل</a>
-      <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
-      <a href="#process" data-ar="الطريقة" data-en="Process">الطريقة</a>
+      <a href="services.html" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="services/templates-free.html" data-ar="القوالب" data-en="Templates">القوالب</a>
+      <a href="updates.html" data-ar="التحديثات" data-en="Updates">التحديثات</a>
       <a href="#payments" data-ar="الدفع" data-en="Payments">الدفع</a>
-      <a href="#faq" data-ar="أسئلة" data-en="FAQ">أسئلة</a>
+      <a href="cv.html" data-ar="السيرة" data-en="CV">السيرة</a>
     </nav>
     <div class="nav-actions">
       <div class="lang" role="group" aria-label="Language">
@@ -64,7 +64,11 @@
       </div>
 
       <div class="film">
-        <video id="film" poster="assets/film-poster.jpg" preload="none" playsinline src="assets/film.mp4"></video>
+        <video id="film" poster="assets/film-poster.jpg" preload="metadata" playsinline muted autoplay loop src="assets/film.mp4"></video>
+        <button class="film-sound" type="button" aria-pressed="false" aria-label="Sound">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>
+          <span data-ar="الصوت مقفول" data-en="Sound off">الصوت مقفول</span>
+        </button>
         <div class="play-hint">
           <button class="play-btn" type="button" aria-label="Play">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -204,52 +208,57 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow" data-ar="الخدمات" data-en="Services">الخدمات</span>
-        <h2 data-ar="إيه اللي ببنيه" data-en="What I build">إيه اللي ببنيه</h2>
-        <p data-ar="أربع حاجات، وكلها بتتسلّم شغالة — مش ملفات تصميم ولا موك أب." data-en="Four things, and each is delivered running — not design files or a mockup.">أربع حاجات، وكلها بتتسلّم شغالة — مش ملفات تصميم ولا موك أب.</p>
+        <h2 data-ar="تسع خدمات، كل واحدة بصفحة" data-en="Nine services, each with its own page">تسع خدمات، كل واحدة بصفحة</h2>
+        <p data-ar="اللي ببنيه واللي بدرّسه واللي ببيعمل معاك — كل خدمة بصفحة بتقولك بتاخد إيه بالظبط." data-en="What I build, what I teach and what I do alongside you — each service on its own page saying exactly what you get.">اللي ببنيه واللي بدرّسه واللي ببيعمل معاك — كل خدمة بصفحة بتقولك بتاخد إيه بالظبط.</p>
       </div>
-      <div class="svc-grid">
-        <div class="svc reveal">
-          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg></div>
-          <h3 data-ar="أنظمة محاسبة ومخازن" data-en="Accounting and inventory systems">أنظمة محاسبة ومخازن</h3>
-          <p data-ar="نظام ERP كامل بقيد ورا كل حركة، وتقارير تتطابق مع الدفاتر." data-en="A full ERP where every movement posts a journal entry, and reports that tie back to the books.">نظام ERP كامل بقيد ورا كل حركة، وتقارير تتطابق مع الدفاتر.</p>
-          <ul>
-            <li data-ar="قيود يومية متزنة وشجرة حسابات كاملة" data-en="Balanced journal entries and a full chart of accounts">قيود يومية متزنة وشجرة حسابات كاملة</li>
-            <li data-ar="مخازن بمتوسط التكلفة وتقييم آلي" data-en="Warehouses at average cost with automatic valuation">مخازن بمتوسط التكلفة وتقييم آلي</li>
-            <li data-ar="خزائن وبنوك وشيكات وسندات" data-en="Treasuries, banks, cheques and vouchers">خزائن وبنوك وشيكات وسندات</li>
-            <li data-ar="ميزان مراجعة وقوائم مالية وتقارير ضريبية" data-en="Trial balance, financial statements and tax reports">ميزان مراجعة وقوائم مالية وتقارير ضريبية</li>
-          </ul>
-        </div>
-        <div class="svc reveal">
-          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18l-2 12H5L3 6zM9 10v4M15 10v4"/></svg></div>
-          <h3 data-ar="متاجر إلكترونية ونقاط بيع" data-en="Online stores and point of sale">متاجر إلكترونية ونقاط بيع</h3>
-          <p data-ar="متجر عربي سريع على الموبايل، مربوط بالمخزون، ومعاه كاشير." data-en="A fast Arabic store built for phones, wired to inventory, with a till beside it.">متجر عربي سريع على الموبايل، مربوط بالمخزون، ومعاه كاشير.</p>
-          <ul>
-            <li data-ar="أقسام ومنتجات بصور وأسعار وسلة" data-en="Categories, products, photos, prices and a cart">أقسام ومنتجات بصور وأسعار وسلة</li>
-            <li data-ar="طلب وتسليم ودفع عند الاستلام" data-en="Ordering, delivery and cash on delivery">طلب وتسليم ودفع عند الاستلام</li>
-            <li data-ar="ربط مباشر بالمخزون ونقاط البيع" data-en="Direct link to inventory and POS">ربط مباشر بالمخزون ونقاط البيع</li>
-          </ul>
-        </div>
-        <div class="svc reveal">
-          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v6H4zM4 14h10v6H4z"/></svg></div>
-          <h3 data-ar="لوحات تحكم وإدارة محتوى" data-en="Dashboards and content management">لوحات تحكم وإدارة محتوى</h3>
-          <p data-ar="محتوى الشركة (أخبار، عروض، صفحات، عاملين) بيتدار من لوحة تحكم بدون كود." data-en="A company's content — news, offers, pages, staff — managed from a dashboard with no code.">محتوى الشركة (أخبار، عروض، صفحات، عاملين) بيتدار من لوحة تحكم بدون كود.</p>
-          <ul>
-            <li data-ar="صلاحيات لكل مستخدم على حدة" data-en="Permissions per user">صلاحيات لكل مستخدم على حدة</li>
-            <li data-ar="سجل نشاط لكل حركة" data-en="An activity log for every action">سجل نشاط لكل حركة</li>
-            <li data-ar="عربي وإنجليزي في نفس النظام" data-en="Arabic and English in the same system">عربي وإنجليزي في نفس النظام</li>
-          </ul>
-        </div>
-        <div class="svc reveal">
-          <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18V8m5 10V5m5 13v-7m5 7V9"/></svg></div>
-          <h3 data-ar="تقفيل التكاليف" data-en="Costing and month-end close">تقفيل التكاليف</h3>
-          <p data-ar="شيتات Excel اللي بتقفل بيها الشهر بتتحول نظام بيحسب لوحده." data-en="The Excel sheets you close the month with become a system that calculates for you.">شيتات Excel اللي بتقفل بيها الشهر بتتحول نظام بيحسب لوحده.</p>
-          <ul>
-            <li data-ar="تكلفة صنف ومتوسط تكلفة وحركة مخزن" data-en="Item cost, average cost and stock movement">تكلفة صنف ومتوسط تكلفة وحركة مخزن</li>
-            <li data-ar="تقارير تكلفة وتقفيل شهري" data-en="Cost reports and month-end close">تقارير تكلفة وتقفيل شهري</li>
-            <li data-ar="مراجعة أرقام الشيت قبل التسليم" data-en="The sheet's numbers reviewed before handover">مراجعة أرقام الشيت قبل التسليم</li>
-          </ul>
-        </div>
+      <div class="svc-grid svc-grid-3">
+        <a class="svc-card reveal" href="services/websites.html">
+          <h3 data-ar="مواقع الويب" data-en="Websites">مواقع الويب</h3>
+          <p data-ar="موقع عربي سريع بصفحات حقيقية لكل خدمة." data-en="A fast Arabic site with a real page for each service.">موقع عربي سريع بصفحات حقيقية لكل خدمة.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/web-apps.html">
+          <h3 data-ar="تطبيقات ويب وأنظمة" data-en="Web applications">تطبيقات ويب وأنظمة</h3>
+          <p data-ar="أنظمة فواتير ومخازن وخزينة وتقارير بقيد ورا كل حركة." data-en="Invoicing, stock, treasury and reports, with a journal entry behind every movement.">أنظمة فواتير ومخازن وخزينة وتقارير بقيد ورا كل حركة.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/mobile-apps.html">
+          <h3 data-ar="تطبيقات الموبايل" data-en="Mobile apps">تطبيقات الموبايل</h3>
+          <p data-ar="تطبيق أندرويد وiOS من نفس الكود، أو PWA من المتصفح." data-en="Android and iOS from one codebase, or a PWA from the browser.">تطبيق أندرويد وiOS من نفس الكود، أو PWA من المتصفح.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/accounting-review.html">
+          <h3 data-ar="مراجعة وإمساك دفاتر" data-en="Accounting review">مراجعة وإمساك دفاتر</h3>
+          <p data-ar="تقفيل الشهر ومطابقات البنك والمخزون وميزان يتطابق." data-en="Month close, bank and stock reconciliations, a trial balance that ties.">تقفيل الشهر ومطابقات البنك والمخزون وميزان يتطابق.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/cost-accounting-course.html">
+          <h3 data-ar="دورات محاسبة التكاليف" data-en="Cost accounting courses">دورات محاسبة التكاليف</h3>
+          <p data-ar="دورة عملية على تكلفة الصنف بملفات إكسل تفضل معاك." data-en="A practical item-costing course with Excel files you keep.">دورة عملية على تكلفة الصنف بملفات إكسل تفضل معاك.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/excel-courses.html">
+          <h3 data-ar="دورات إكسل ودوريات" data-en="Excel courses & sessions">دورات إكسل ودوريات</h3>
+          <p data-ar="من المعادلات والـ Pivot لحد شيت التقفيل، ودوريات أسبوعية." data-en="From formulas and PivotTables to a close sheet, plus weekly sessions.">من المعادلات والـ Pivot لحد شيت التقفيل، ودوريات أسبوعية.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/cv-writing.html">
+          <h3 data-ar="كتابة السيرة الذاتية" data-en="CV writing">كتابة السيرة الذاتية</h3>
+          <p data-ar="CV عربي أو إنجليزي مقروء للأنظمة، PDF وملف قابل للتعديل." data-en="An Arabic or English CV that parses cleanly, PDF plus an editable file.">CV عربي أو إنجليزي مقروء للأنظمة، PDF وملف قابل للتعديل.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/templates-free.html">
+          <h3 data-ar="قوالب مجانية" data-en="Free templates">قوالب مجانية</h3>
+          <p data-ar="ملفات إكسل جاهزة للتحميل، ببلاش وبدون تسجيل." data-en="Excel files to download, free, with no sign-up.">ملفات إكسل جاهزة للتحميل، ببلاش وبدون تسجيل.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
+        <a class="svc-card reveal" href="services/templates-pro.html">
+          <h3 data-ar="قوالب احترافية" data-en="Professional templates">قوالب احترافية</h3>
+          <p data-ar="تقفيل وتكاليف وتدفقات، بتتظبط على شغلك قبل التسليم." data-en="Close, costing and cash-flow files, set up for your work before handover.">تقفيل وتكاليف وتدفقات، بتتظبط على شغلك قبل التسليم.</p>
+          <span class="svc-more" data-ar="التفاصيل ←" data-en="Details →">التفاصيل ←</span>
+        </a>
       </div>
+      <p class="note reveal" data-ar="مفيش أرقام عملاء ولا شهادات ملفقة. اللي بتشوفه هو الشغل نفسه على لينك مفتوح." data-en="No client counts and no invented testimonials. What you see is the work itself on an open link.">مفيش أرقام عملاء ولا شهادات ملفقة. اللي بتشوفه هو الشغل نفسه على لينك مفتوح.</p>
     </div>
   </section>
 
@@ -313,6 +322,19 @@
       <div class="why-card reveal">
         <blockquote data-ar="«أغلب الأنظمة اللي بتتباع بتقول إنها بتعمل قيود. المشكلة مش القيد، المشكلة إن القيد يكون متزن والرقم يطابق اللي في المخزن والخزينة.»" data-en="“Most systems for sale say they post entries. The problem is not the entry — it is that the entry balances and the number matches what is in the warehouse and the till.”">«أغلب الأنظمة اللي بتتباع بتقول إنها بتعمل قيود. المشكلة مش القيد، المشكلة إن القيد يكون متزن والرقم يطابق اللي في المخزن والخزينة.»</blockquote>
         <div class="who" data-ar="أحمد تركي — محاسب تكاليف ومطوّر أنظمة" data-en="Ahmed El-Torky — cost accountant and systems developer">أحمد تركي — محاسب تكاليف ومطوّر أنظمة</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="updates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-ar="التحديثات" data-en="Updates">التحديثات</span>
+        <h2 data-ar="آخر اللي بيحصل" data-en="What's new">آخر اللي بيحصل</h2>
+        <p data-ar="الصفحة دي بتتحدث كل يوم: نظام اتظبط، قالب نزل، دورة فتحت." data-en="Updated every day: a system fixed, a template out, a course opening.">الصفحة دي بتتحدث كل يوم: نظام اتظبط، قالب نزل، دورة فتحت.</p>
+      </div>
+      <div class="post-list" data-updates="3">
+        <p class="post-empty" data-ar="بيتحمّل…" data-en="Loading…">بيتحمّل…</p>
       </div>
     </div>
   </section>
@@ -425,7 +447,9 @@
       <div>
         <h4 data-ar="الصفحات" data-en="Pages">الصفحات</h4>
         <ul>
-          <li><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+          <li><a href="services.html" data-ar="كل الخدمات" data-en="All services">كل الخدمات</a></li>
+          <li><a href="services/templates-free.html" data-ar="قوالب مجانية" data-en="Free templates">قوالب مجانية</a></li>
+          <li><a href="updates.html" data-ar="التحديثات" data-en="Updates">التحديثات</a></li>
           <li><a href="cv.html" data-ar="السيرة الذاتية" data-en="CV">السيرة الذاتية</a></li>
           <li><a href="quote.html" data-ar="نموذج عرض سعر" data-en="Quote template">نموذج عرض سعر</a></li>
           <li><a href="privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a></li>
@@ -453,5 +477,6 @@
 </footer>
 
 <script src="app.js"></script>
+<script src="assets/updates.js"></script>
 </body>
 </html>
