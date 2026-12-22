@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "posts": [
+    {
+      "id": "2026-12-22-price-vs-usage-variance",
+      "date": "2026-12-22",
+      "tags": [
+        "تكلفة معيارية",
+        "variance"
+      ],
+      "title": {
+        "ar": "الفرق بين المعيار والفعل: سعر ولا كمية؟",
+        "en": "Standard vs actual: is the gap price or quantity?"
+      },
+      "body": {
+        "ar": "فرق ١,٩٤٠ جنيه على الخامة في شهر واحد مالوش معنى لو جاي في رقم واحد. لو قسمته نصين: ١,٠٤٠ بسبب سعر الكيلو (٤٧ بدل ٤٥)، و٩٠٠ بسبب الكمية المستهلكة (٥٢٠ كيلو بدل ٥٠٠).\n\nالقسمة بتخلي لكل نص مسؤول: السعر للمشتريات، والكمية للإنتاج. والمثال كامل بالجدول وطريقة الحساب على صفحته.",
+        "en": "A 1,940 EGP material gap for the month means nothing as one number. Split it: 1,040 from the price of the kilo (47 instead of 45) and 900 from the quantity used (520 kg instead of 500).\n\nEach half then has an owner: price for purchasing, quantity for production. The full working, with the table and the convention to fix, is on its page."
+      },
+      "link": {
+        "href": "updates/2026-12-22-price-vs-usage-variance.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
     {
       "id": "2026-12-21-product-cost-vs-material-price",
       "date": "2026-12-21",
