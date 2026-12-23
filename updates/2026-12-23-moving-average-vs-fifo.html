@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ar="المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار — أحمد تركي" data-en="Moving average or FIFO? — Ahmed El-Torky">المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار — أحمد تركي</title>
+<meta name="description" data-ar="نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة." data-en="Same goods, same cash, a different number: 250 EGP moves between cost of sales and stock. A worked example and when to pick each method." content="نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة.">
+<meta property="og:type" content="website">
+<meta property="og:title" data-ar="المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار" data-en="Moving average or FIFO?" content="المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار">
+<meta property="og:description" data-ar="نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة." data-en="Same goods, same cash, a different number: 250 EGP moves between cost of sales and stock. A worked example and when to pick each method." content="نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة.">
+<meta property="og:image" content="https://nfpcosting.github.io/ahmed-torky/assets/og-image.jpg">
+<meta property="og:url" content="https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html">
+<meta name="theme-color" content="#06070b">
+<link rel="canonical" href="https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../updates.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../favicon.ico">
+
+<!-- seo:start -->
+<meta property="og:site_name" content="TORKY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار — أحمد تركي">
+<meta name="twitter:description" content="نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة.">
+<meta name="twitter:image" content="https://nfpcosting.github.io/ahmed-torky/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="TORKY — أنظمة ومتاجر">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://nfpcosting.github.io/ahmed-torky/#person",
+   "name": "Ahmed El-Torky",
+   "alternateName": "أحمد تركي",
+   "jobTitle": "محاسب تكاليف ومطوّر أنظمة",
+   "description": "محاسب تكاليف بيبني أنظمة محاسبية ومتاجر إلكترونية شغّالة.",
+   "url": "https://nfpcosting.github.io/ahmed-torky/",
+   "image": "https://nfpcosting.github.io/ahmed-torky/assets/og-image.jpg",
+   "email": "lrtorky@gmail.com",
+   "telephone": "+201063452649",
+   "knowsLanguage": [
+    "ar",
+    "en"
+   ],
+   "knowsAbout": [
+    "محاسبة التكاليف",
+    "أنظمة ERP",
+    "المتاجر الإلكترونية",
+    "Excel",
+    "تحليل التكاليف الصناعية"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://nfpcosting.github.io/ahmed-torky/#org",
+   "name": "TORKY",
+   "url": "https://nfpcosting.github.io/ahmed-torky/",
+   "image": "https://nfpcosting.github.io/ahmed-torky/assets/og-image.jpg",
+   "founder": {
+    "@id": "https://nfpcosting.github.io/ahmed-torky/#person"
+   },
+   "email": "lrtorky@gmail.com",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+201063452649",
+    "contactType": "sales",
+    "availableLanguage": [
+     "ar",
+     "en"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "الرئيسية",
+     "item": "https://nfpcosting.github.io/ahmed-torky/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "التحديثات",
+     "item": "https://nfpcosting.github.io/ahmed-torky/updates.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "الفرق بين المعيار والفعل: سعر ولا كمية؟",
+     "item": "https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html"
+    }
+   ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html#article",
+   "headline": "المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار",
+   "description": "نفس البضاعة ونفس الفلوس ورقم مختلف: 250 جنيه بتتنقل بين تكلفة المبيعات والمخزون. مثال بالجدول، وإمتى تختار كل طريقة.",
+   "url": "https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://nfpcosting.github.io/ahmed-torky/updates/2026-12-23-moving-average-vs-fifo.html"
+   },
+   "image": "https://nfpcosting.github.io/ahmed-torky/assets/og-image.jpg",
+   "author": {
+    "@id": "https://nfpcosting.github.io/ahmed-torky/#person"
+   },
+   "publisher": {
+    "@id": "https://nfpcosting.github.io/ahmed-torky/#org"
+   },
+   "inLanguage": "ar"
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+</head>
+<body class="lang-ar">
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html" aria-label="TORKY">
+      <span class="dot"></span>
+      <span>TORKY<small data-ar="أنظمة ومتاجر" data-en="systems &amp; stores">أنظمة ومتاجر</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../work.html" data-ar="الشغل" data-en="Work">الشغل</a>
+      <a href="../services.html" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="../services/templates-free.html" data-ar="القوالب" data-en="Templates">القوالب</a>
+      <a href="../updates.html" aria-current="page" data-ar="التحديثات" data-en="Updates">التحديثات</a>
+      <a href="../about.html" data-ar="عني" data-en="About">عني</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" aria-pressed="true">عربي</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-gold btn-sm" href="https://wa.me/201063452649" target="_blank" rel="noopener" data-ar="اتكلم معايا" data-en="Talk to me">اتكلم معايا</a>
+      <button class="nav-toggle" type="button" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow" data-ar="تكلفة المخزون" data-en="Inventory costing">تكلفة المخزون</span>
+      <h1 data-ar="المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار" data-en="Moving average or FIFO: where the difference shows">المتوسط المتحرك ولا FIFO: الفرق فين وإمتى تختار</h1>
+      <p data-ar="الطريقتين مقبولتين، لكن كل واحدة بتطلع رقم مختلف لتكلفة المبيعات وقيمة المخزون. الفرق بيظهر في الميزان، مش في الخزنة." data-en="Both methods are accepted, but each gives a different cost of sales and closing stock. The difference shows in the balance sheet, not in the cash.">الطريقتين مقبولتين، لكن كل واحدة بتطلع رقم مختلف لتكلفة المبيعات وقيمة المخزون. الفرق بيظهر في الميزان، مش في الخزنة.</p>
+      <div class="updated" data-ar="٢٣ ديسمبر ٢٠٢٦" data-en="23 December 2026">٢٣ ديسمبر ٢٠٢٦</div>
+    </div>
+  </section>
+
+  <section class="wrap updates-body">
+    <nav class="legal-nav updates-nav" aria-label="المواضيع">
+      <a href="../updates.html" data-ar="كل التحديثات" data-en="All updates">كل التحديثات</a>
+      <a href="#fifo" data-ar="الجدول والمقارنة" data-en="The table and the comparison">الجدول والمقارنة</a>
+    </nav>
+
+    <div class="updates-feed">
+
+      <article class="post" id="fifo">
+        <div class="note post-en"><strong>English summary.</strong> Buy 100 kg at 40 and 100 kg at 50, so 200 kg cost 9,000, then sell 150 kg. Moving average costs the sale at 45/kg: 6,750, leaving 2,250. FIFO costs it as 100 x 40 plus 50 x 50: 6,500, leaving 2,500. Same goods, same cash, and 250 EGP moves between cost of sales and stock, and from there into profit and tax. Both methods are accepted: pick one per company, apply it to every item, and say which one in the policy.</div>
+
+        <div class="post-body">
+          <p>سؤال بيتكرر في كل مصنع وشركة تجارية: المخزون بيتكلف بالمتوسط ولا FIFO؟ الاتنين مقبولين، والاتنين بيقفلوا في الميزان، لكن كل واحدة بتطلع رقم مختلف لتكلفة المبيعات وقيمة المخزون في آخر الشهر. يعني الفرق مش في الخزنة، الفرق في المكسب والضريبة والتقارير اللي بتتبني عليهم.</p>
+
+          <h3>الفرق في جملة واحدة</h3>
+          <p>المتوسط المتحرك بيمسّح سعر الشراء على كل الكمية الموجودة، فبيطلع سعر واحد للصنف بيتحدث مع كل شراء. FIFO بيمشي على الأقدم: البضاعة اللي اتشرت الأول هي اللي بتتكلف الأول، واللي بيفضل في المخزون بياخد سعر الشراء الأخير.</p>
+
+          <h3>مثال بأرقام على الورق</h3>
+          <p>اشترينا 100 كيلو بـ 40، وبعدها 100 كيلو بـ 50، فبقى عندنا 200 كيلو بـ 9,000 جنيه. بعنا 150 كيلو.</p>
+
+          <div class="table-wrap">
+            <table class="post-table">
+              <thead>
+                <tr><th>البند</th><th>المتوسط المتحرك</th><th>FIFO</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>تكلفة الـ 150 كيلو اللي اتباعوا</td><td>150 في 45 = 6,750</td><td>100 في 40، زائد 50 في 50 = 6,500</td></tr>
+                <tr><td>المخزون الباقي (50 كيلو)</td><td>50 في 45 = 2,250</td><td>50 في 50 = 2,500</td></tr>
+                <tr><td>المكسب قبل الضريبة</td><td>أقل بـ 250</td><td>أعلى بـ 250</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>نفس البضاعة، نفس الفلوس اللي اتدفعت، والفرق 250 جنيه بيتنقل بين تكلفة المبيعات والمخزون. في شهر أسعاره بتغلى، FIFO بيدي مكسب أعلى ومخزون أعلى. في شهر أسعاره بتنزل، العكس.</p>
+
+          <div class="note">الأرقام فوق مثال على الورق، مش بيانات عميل.</div>
+
+          <h3>اللي بيخرب الطريقتين</h3>
+          <ul>
+            <li><strong>قيد بتاريخ قديم بعد ما الشهر اتقفل:</strong> المتوسط بيتحسب غلط، وFIFO بيرتب المشتريات غلط.</li>
+            <li><strong>مرتجع بسعر مختلف</strong> عن سعر خروجه الأصلي، فالكمية بترجع بتكلفة مش بتاعتها.</li>
+            <li><strong>حساب التكلفة في آخر الشهر</strong> بدل مع كل حركة، فالأرقام اللي في نص الشهر مش حقيقية.</li>
+            <li><strong>صنف بالمتوسط وصنف FIFO</strong> في نفس الشركة من غير سبب مكتوب، فمفيش مقارنة بين الأصناف.</li>
+          </ul>
+
+          <h3>تختار إمتى إيه</h3>
+          <p>لو أسعار الخامات بتتحرك جامد — بلاستيك، حديد، ورق — وعايز المخزون يعكس سعر السوق الحالي، FIFO بيقربك من ده. لو عندك أصناف كتير وحركة يومية وعايز رقم واحد ثابت لكل صنف وسهولة مراجعة، المتوسط أهدى وأقل وجع في التشغيل.</p>
+          <p>الأهم إنك تختار واحدة لكل شركة، وتطبّقها على كل الأصناف، وتكتبها في سياسة المخزون. تغيير الطريقة في نص السنة بيغير أرقام المقارنة، ولو حصل لازم يتكتب ويتشرح لحد يقرا التقارير.</p>
+          <p>ونقطة مش رأيي: أنهي طريقة بتقبلها مصلحة الضرائب في حالتك وبتشترط إيه في التطبيق، دي حاجة تتأكد منها مع محاسبك الضريبي قبل ما تطبق.</p>
+
+          <p>أنا ببني التكلفة على الأصناف دي في الأنظمة اللي بشتغل عليها: كل حركة مخزون بتحدّث التكلفة وقتها، مش في آخر الشهر، والفرق بيظهر في تقرير تقدر ترجع له.</p>
+        </div>
+
+        <div class="post-foot">
+          <a class="btn btn-ghost btn-sm" href="https://wa.me/201063452649" target="_blank" rel="noopener" data-ar="كلمني على واتساب" data-en="Message me on WhatsApp">كلمني على واتساب</a>
+          <a class="post-back" href="../updates.html" data-ar="كل التحديثات" data-en="All updates">كل التحديثات</a>
+          <a class="post-back" href="../index.html#work" data-ar="شوف الأنظمة الشغالة" data-en="See the systems running">شوف الأنظمة الشغالة</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html"><span class="dot"></span><span>TORKY</span></a>
+        <p data-ar="أحمد تركي — محاسب تكاليف ومطوّر أنظمة. أنظمة محاسبية ومتاجر إلكترونية عربية، بتتسلّم شغالة على لينك." data-en="Ahmed El-Torky — cost accountant and systems developer. Arabic accounting systems and online stores, delivered running on a link.">أحمد تركي — محاسب تكاليف ومطوّر أنظمة. أنظمة محاسبية ومتاجر إلكترونية عربية، بتتسلّم شغالة على لينك.</p>
+      </div>
+      <div>
+        <h4 data-ar="الشغل" data-en="Work">الشغل</h4>
+        <ul>
+          <li><a href="https://melt.torkyerb.xyz/" target="_blank" rel="noopener">Torky ERP</a></li>
+          <li><a href="https://seestore.torkyerb.xyz/" target="_blank" rel="noopener">SEE STORE</a></li>
+          <li><a href="https://zad.torkyerb.xyz/" target="_blank" rel="noopener" data-ar="الميكانيكى برو" data-en="El-Mekaniky Pro">الميكانيكى برو</a></li>
+          <li><a href="https://egylaundry.torkyerb.xyz/" target="_blank" rel="noopener" data-ar="المصرية PRO" data-en="El-Masreya PRO">المصرية PRO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ar="الصفحات" data-en="Pages">الصفحات</h4>
+        <ul>
+          <li><a href="../services.html" data-ar="كل الخدمات" data-en="All services">كل الخدمات</a></li>
+          <li><a href="../services/templates-free.html" data-ar="قوالب مجانية" data-en="Free templates">قوالب مجانية</a></li>
+          <li><a href="../updates.html" data-ar="التحديثات" data-en="Updates">التحديثات</a></li>
+          <li><a href="../index.html#services" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+          <li><a href="../cv.html" data-ar="السيرة الذاتية" data-en="CV">السيرة الذاتية</a></li>
+          <li><a href="../quote.html" data-ar="نموذج عرض سعر" data-en="Quote template">نموذج عرض سعر</a></li>
+          <li><a href="../privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a></li>
+          <li><a href="../terms.html" data-ar="شروط الاستخدام" data-en="Terms of use">شروط الاستخدام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+        <ul>
+          <li><a href="https://wa.me/201063452649" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:lrtorky@gmail.com">lrtorky@gmail.com</a></li>
+          <li><a href="tel:+201063452649">01063452649</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Ahmed El-Torky — TORKY</span>
+      <span class="legal">
+        <a href="../privacy.html" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a>
+        <a href="../terms.html" data-ar="الشروط" data-en="Terms">الشروط</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

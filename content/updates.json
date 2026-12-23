@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "posts": [
+    {
+      "id": "2026-12-23-moving-average-vs-fifo",
+      "date": "2026-12-23",
+      "tags": [
+        "المخزون",
+        "inventory"
+      ],
+      "title": {
+        "ar": "المتوسط المتحرك ولا FIFO: الفرق فين؟",
+        "en": "Moving average or FIFO: where the difference shows"
+      },
+      "body": {
+        "ar": "نفس البضاعة ونفس الفلوس، ورقم مختلف: اشترينا ١٠٠ كيلو بـ٤٠ و١٠٠ كيلو بـ٥٠، وبعنا ١٥٠. المتوسط بيكلّف البيع بـ٦,٧٥٠ ويسيب مخزون ٢,٢٥٠، وFIFO بيكلّف البيع بـ٦,٥٠٠ ويسيب ٢,٥٠٠.\n\nالـ٢٥٠ جنيه بيتنقلوا بين تكلفة المبيعات والمخزون، ومنهم للمكسب والضريبة. الطريقتين مقبولين، بس لازم تختار واحدة وتلتزم بيها لكل صنف.",
+        "en": "Same goods, same cash, a different number: 100 kg bought at 40 and 100 kg at 50, then 150 kg sold. Moving average costs the sale at 6,750 and leaves 2,250; FIFO costs it at 6,500 and leaves 2,500.\n\nThe 250 EGP moves between cost of sales and stock, and from there into profit and tax. Both methods are accepted; pick one and keep it for every item."
+      },
+      "link": {
+        "href": "updates/2026-12-23-moving-average-vs-fifo.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
     {
       "id": "2026-12-22-price-vs-usage-variance",
       "date": "2026-12-22",
