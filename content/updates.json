@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "posts": [
+    {
+      "id": "2026-12-24-month-end-close-checklist",
+      "date": "2026-12-24",
+      "tags": [
+        "إغلاق الشهر",
+        "month-end"
+      ],
+      "title": {
+        "ar": "إغلاق الشهر: 8 حاجات تتقفل قبل أي تقرير",
+        "en": "Month-end close: eight things before any report"
+      },
+      "body": {
+        "ar": "أغلب التقارير الغلط مش غلط في المعادلة، غلط في شهر اتقفل ناقص: حركة مخزون ناقصة، جرد بلا سبب، بضاعة وصلت وفاتورتها لسه، كهربا الشهر اللي فات لسه محملتش، أو مرتبات على الشهر الغلط.\n\nالترتيب: الحركات، ثم التكلفة، ثم القيود، ثم التقارير، وبعد كده بس اقفل الشهر. القايمة كاملة على صفحتها.",
+        "en": "Most wrong reports are not wrong formulas: they come from a month closed while something was missing - a stock movement, an unexplained count difference, goods received without an invoice, last month's electricity not accrued, payroll on the wrong month.\n\nThe order: movements, then cost, then entries, then reports, and only then close the period. The full list is on its page."
+      },
+      "link": {
+        "href": "updates/2026-12-24-month-end-close-checklist.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
     {
       "id": "2026-12-23-moving-average-vs-fifo",
       "date": "2026-12-23",
