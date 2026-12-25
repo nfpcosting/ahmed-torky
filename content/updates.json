@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "posts": [
+    {
+      "id": "2026-12-25-excel-table-habit",
+      "date": "2026-12-25",
+      "tags": [
+        "إكسل",
+        "excel"
+      ],
+      "title": {
+        "ar": "حاجة واحدة في الإكسل توفّر يوم كل شهر",
+        "en": "One Excel habit that saves a day a month"
+      },
+      "body": {
+        "ar": "لو بتعيد بناء شيت التكاليف كل شهر بالنسخ واللصق، المشكلة مش الوقت، المشكلة أول صنف جديد: صف بيسيب، أو عمود بيتحرك وVLOOKUP يرجع رقم غلط من غير ما حد ياخد باله.\n\nالحل مش معادلة سحرية: جدول إكسل واحد للأصناف، التكلفة بتتسحب بالكود بـ INDEX/MATCH، والإجماليات بـ SUMIFS على الجدول. ضيف صف، والرقم بيتحدث لوحده. المعادلات والمثال على صفحته.",
+        "en": "If you rebuild the cost sheet by copy and paste every month, the time is not the problem: the first new item is. A missed row, or a column that moves and a lookup that returns the wrong number without anyone noticing.\n\nThe fix is not a magic formula: one Excel table for the items, cost pulled by code with INDEX/MATCH, totals with SUMIFS over the table. Add a row and the number updates itself. The formulas and the example are on its page."
+      },
+      "link": {
+        "href": "updates/2026-12-25-excel-table-habit.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
     {
       "id": "2026-12-24-month-end-close-checklist",
       "date": "2026-12-24",
