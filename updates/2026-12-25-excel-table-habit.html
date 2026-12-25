@@ -184,12 +184,12 @@
           </ul>
 
           <h3>المعادلات</h3>
-          <pre style="direction:ltr;text-align:left;font-size:13px;line-height:1.7;overflow-x:auto;border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(255,255,255,.02);margin-top:12px;font-family:ui-monospace,Menlo,Consolas,monospace">=SUMIFS(الحركة[الكمية]; الحركة[الكود]; $A2)
+          <pre style="direction:ltr;text-align:left;font-size:13px;line-height:1.7;overflow-x:auto;border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(255,255,255,.02);margin-top:12px;font-family:ui-monospace,Menlo,Consolas,monospace">=SUMIFS(Moves[Qty]; Moves[Code]; $A2)
 
-=INDEX(الأصناف[التكلفة المعيارية]; MATCH($A2; الأصناف[الكود]; 0))
+=INDEX(Items[StdCost]; MATCH($A2; Items[Code]; 0))
 
-=XLOOKUP($A2; الأصناف[الكود]; الأصناف[التكلفة المعيارية]; "غير موجود")</pre>
-          <p>لو نسخة الإكسل عندك بتفصل بفاصلة منقوطة، استبدل الفاصلة المنقوطة بفاصلة. وXLOOKUP محتاج مايكروسوفت 365؛ لو مش عندك، INDEX/MATCH بيعمل نفس الشغل.</p>
+=XLOOKUP($A2; Items[Code]; Items[StdCost]; "not found")</pre>
+          <p>سمّي الجداول اللي تحبها؛ اللي فوق أسماء إنجليزية عشان المعادلة تتقرا صح على الشاشة، ولو سميتها بالعربي انسخ المعادلة من الإكسل نفسه. ولو نسخة الإكسل عندك بتفصل بفاصلة، استبدل الفاصلة المنقوطة بفاصلة. وXLOOKUP محتاج مايكروسوفت 365؛ لو مش عندك، INDEX/MATCH بيعمل نفس الشغل.</p>
 
           <h3>مثال بالأرقام</h3>
           <div class="table-wrap">
