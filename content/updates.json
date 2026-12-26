@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "posts": [
+    {
+      "id": "2026-12-26-cash-vs-book-balance",
+      "date": "2026-12-26",
+      "tags": [
+        "الخزينة",
+        "cash"
+      ],
+      "title": {
+        "ar": "رصيد الخزينة في الدفاتر مش الفلوس اللي في الدرج",
+        "en": "The cash balance in the books is not the money in the drawer"
+      },
+      "body": {
+        "ar": "في آخر الشهر بيطلع فرق بين الخزينة والدفاتر، والفرق بيتسجل في حساب وسيط وبيتقفل. المشكلة إن الفرق نتيجة مش سبب: مصروف مدفوع ومش مسجل، تحصيل مسجل مرتين، سلفة موظف اتسجلت مصروف، أو شيك متسجل كأنه نقد.\n\nكل واحد ليه مكان صح يتسجل فيه، وكل واحد ليه إجراء بيمنع تكراره. التفاصيل على صفحته.",
+        "en": "Every month the drawer and the books disagree, and the gap goes to a suspense account and gets closed. The gap is a result, not a cause: a payment made and not recorded, a collection posted twice, a staff advance booked as an expense, or a cheque counted as cash.\n\nEach one has a correct place in the books and a habit that stops it repeating. The detail is on its page."
+      },
+      "link": {
+        "href": "updates/2026-12-26-cash-vs-book-balance.html",
+        "label": {
+          "ar": "اقرا المقال كامل",
+          "en": "Read the full piece"
+        }
+      }
+    },
     {
       "id": "2026-12-25-excel-table-habit",
       "date": "2026-12-25",
